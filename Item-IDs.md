@@ -1,4 +1,4 @@
-| Item | ID|
+| Item | Numeric Value|
 | --- | ---|
 CT_TRIPWIRE | 1 |
 CT_GASOLINE | 2 |
