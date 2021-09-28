@@ -1,4 +1,4 @@
-Weapon Adjuster
+**bEnableWeaponAdjuster** needs to be set to true in the ini in order for any changes to take effect!
 
 Weapon Adjuster allows to change some hardcoded properties such as head explosions
 and allows to change execution type & allow firearms to use them.
