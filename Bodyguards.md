@@ -1,5 +1,5 @@
 # Bodyguards
-A new added in 0.5.9 of PluginMH, it allows to create simple buddies that will follow you around.
+A new feature added in 0.5.9 of PluginMH, it allows to create simple buddies that will follow you around.
 
 They can be created both from the menu and from the console, menu is a bit limited as it offers
 a few templates.
