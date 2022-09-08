@@ -20,6 +20,7 @@ Simply create an entry from bodyguards section, note that it is extremely limite
 
 
 ## Notes
+- Install all weapons in all levels for best experience (https://www.dixmor-hospital.com/mods/view/all-weapons-in-all-levels-2021)
 - The game AI engine is not really designed for attacking buddies so they might not work that good
 - Some animation blocks may have missing animations for certain hit reactions, this will cause the game to crash
 - AI buddies have a hard time figuring out who to attack, unless player is directly attacked by an enemy or player attacks someone
